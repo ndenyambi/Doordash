@@ -19,6 +19,11 @@ const transactionSchema = new Schema(
       ref: "User",
       required: true,
     },
+    vendor: {
+      type: Schema.Types.ObjectId,
+      ref: "User",
+      required: false,
+    },
   },
   { timestamps: true }
 );
